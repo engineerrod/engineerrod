@@ -1,4 +1,13 @@
-## Hi there 👋
+<p align="center">
+    <img src="pictures/DSC_0089-ANIMATION.gif" alt="Animated GIF" width="60%">
+</p>
+
+<p align="center">
+Engineer Rodrigo on GitHub
+</p>
+
+<p align="center">Made with ❤️ in Moscow, ID</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=inyogeshwar&show_icons=true)
 
 <!--
 **engineerrod/engineerrod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
